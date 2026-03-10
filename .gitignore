@@ -1,0 +1,23 @@
+# Virtual environments
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data files
+data/raw/*
+data/processed/*
+
+# Databases
+*.db
+*.sqlite
+
+# SQLite browser project file
+*.sqbpro
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
